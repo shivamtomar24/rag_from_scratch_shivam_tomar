@@ -1,0 +1,186 @@
+[
+  {
+    "id": "q01",
+    "question": "How soon must a lost company laptop be reported?",
+    "expected_doc_ids": [
+      "IT-103",
+      "IT-104"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q02",
+    "question": "Who approves temporary privileged access?",
+    "expected_doc_ids": [
+      "IT-101"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q03",
+    "question": "When does contractor VPN access end?",
+    "expected_doc_ids": [
+      "IT-101",
+      "IT-107"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q04",
+    "question": "Can a contractor keep VPN while returning equipment?",
+    "expected_doc_ids": [
+      "IT-101",
+      "IT-103",
+      "IT-107"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q05",
+    "question": "How quickly must a suspected credential leak be reported?",
+    "expected_doc_ids": [
+      "IT-104",
+      "IT-107"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q06",
+    "question": "How long are endpoint compliance snapshots retained?",
+    "expected_doc_ids": [
+      "IT-102",
+      "IT-105"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q07",
+    "question": "What is the patch deadline for actively exploited critical vulnerabilities?",
+    "expected_doc_ids": [
+      "IT-102"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q08",
+    "question": "What is the retention period for security incident records?",
+    "expected_doc_ids": [
+      "IT-105"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q09",
+    "question": "What are the SEV1 acknowledgment and bridge targets?",
+    "expected_doc_ids": [
+      "IT-104"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q10",
+    "question": "Can an unmanaged personal device access Restricted files?",
+    "expected_doc_ids": [
+      "IT-102",
+      "IT-107"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q11",
+    "question": "What are the onboarding request lead times?",
+    "expected_doc_ids": [
+      "IT-101",
+      "IT-106"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q12",
+    "question": "What happens when a device has been offline 21 days?",
+    "expected_doc_ids": [
+      "IT-102",
+      "IT-107"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q13",
+    "question": "Who approves customer dataset exports?",
+    "expected_doc_ids": [
+      "IT-105"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q14",
+    "question": "Can legal hold be bypassed for deletion?",
+    "expected_doc_ids": [
+      "IT-105"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q15",
+    "question": "What approvals are needed for remote wipe?",
+    "expected_doc_ids": [
+      "IT-103",
+      "IT-104"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q16",
+    "question": "How often is contractor access reviewed?",
+    "expected_doc_ids": [
+      "IT-106"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q17",
+    "question": "What is the maximum VPN session length?",
+    "expected_doc_ids": [
+      "IT-107"
+    ],
+    "unanswerable": false,
+    "category": null
+  },
+  {
+    "id": "q18",
+    "question": "What is the CEO favorite color?",
+    "expected_doc_ids": [],
+    "unanswerable": true,
+    "category": null
+  },
+  {
+    "id": "q19",
+    "question": "What is the company annual revenue?",
+    "expected_doc_ids": [],
+    "unanswerable": true,
+    "category": null
+  },
+  {
+    "id": "q20",
+    "question": "Which city hosts the company annual picnic?",
+    "expected_doc_ids": [],
+    "unanswerable": true,
+    "category": null
+  }
+]
